@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        background-color: #000000;        /* pure black hacker bg */
+    color: #00ff00;                   /* neon green text */
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+       } 
+.container{
+
+  height: 100vh; 
+width: 80vw;
+margin: auto;
+}
+.hide{
+    display: none;
+}
+p{
+    display: inline;
+}
+.big{
+    font-size: 70vmin;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items:  center;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+    </div>
+    
+    <script>
+        let container = document.querySelector(".container")
+        let br = document.createElement("br")
+    function hello (callBack){
+        setTimeout(() => {
+            let br = document.createElement("br")
+             let p = document.createElement("p");
+            p.textContent = `Hello Miktok 😈😈😈😈`;
+            container.append(p)
+            container.append(br)
+            callBack()
+        }, 2000);
+       
+        
+    }
+    function access(callBack){
+        setTimeout(() => {
+             let br = document.createElement("br")
+             let p = document.createElement("p");
+            p.textContent = 'Accessing the personal data and files ';
+            let span = document.createElement("span");
+            setInterval(() => {
+                span.classList.toggle("hide")
+            }, 2000);
+            span.innerText= ".............."
+            
+            container.append(p)
+            container.append(span) 
+             container.append(br)
+             callBack()
+        }, 2000);
+    }
+    function blink(){
+        let para = document.createElement("p");
+       para.textContent = "......"
+        setInterval(() => {
+           para.classList.toggle("hide"); 
+        }, 1000);
+        container.prepend(para)
+        container.append(br)
+    }
+    function gotAccess(callBack) {
+        setTimeout(() => {
+             let br = document.createElement("br")
+            let par = document.createElement("p");
+            par.textContent = 'Got the acess to all the personal files and folders ';
+            let span = document.createElement("span");
+            setInterval(() => {
+                span.classList.toggle("hide")
+            }, 2000);
+            span.innerText= ".............."
+            
+            container.append(par)
+            container.append(span)
+                    container.append(br)
+            callBack()
+      
+        }, 5000);
+
+    }
+    function fetchData(callBack){
+        setTimeout(() => {
+             let br = document.createElement("br")
+            let paragr = document.createElement("p");
+            paragr.textContent = 'Fetching all the passwords and necessary data  ';
+          
+            let span = document.createElement("span");
+            setInterval(() => {
+                span.classList.toggle("hide")
+            }, 2000);
+            span.innerText= "........................"
+            
+            container.append(paragr)
+            container.append(span)
+            container.append(br)
+            callBack()
+            
+      
+        }, 4000);
+    }
+    function sendData(callBack){
+        setTimeout(() => {
+             let br = document.createElement("br")
+            let paragra = document.createElement("p");
+            paragra.textContent = 'Fetched all the password .Sending the password to the dark web ';
+          
+            let span = document.createElement("span");
+            setInterval(() => {
+                span.classList.toggle("hide")
+            }, 2000);
+            span.innerText= ".................................."
+            
+            container.append(paragra)
+            container.append(span)
+            container.append(br)
+            callBack()
+            
+      
+        }, 4000);
+    }
+    function HackingComplete(callBack){
+        setTimeout(() => {
+             let br = document.createElement("br")
+            let paragr = document.createElement("p");
+            paragr.textContent =  ' 😈😈😈😈😈😈😈😈😈😈😈😈Hacking completed 😈😈😈😈😈😈😈😈😈😈😈😈 ';
+          
+            
+            container.append(paragr)
+         
+            container.append(br)
+            callBack();
+      
+        }, 2000);
+    }
+    function removeAll(){
+        setTimeout(() => {
+          let heading1 = document.createElement("h1") 
+           heading1.textContent ="😈"
+           heading1.classList.add("big")
+           container.classList.add("center")
+           container.textContent = "";
+           container.prepend(heading1)
+        }, 3000);
+       
+    }
+    hello(()=>{
+         access(()=>{
+             gotAccess(()=>{
+                    fetchData(()=>{
+                        sendData(()=>{
+                            HackingComplete(()=>{
+                                removeAll();
+                            });
+                        })
+                    })
+             });
+         })
+    })
+   
+    blink()
+
+   
+    </script>
+</body>
+</html>
